@@ -1,0 +1,8 @@
+numpy
+scipy
+pandas
+opencv-python-headless
+scikit-image
+scikit-learn
+joblib
+PyYAML

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# 학습 산출물은 저장소에 담지 않는다.
+artifacts/
+models/
+*.pkl
+*.joblib
+*.npy
+
+# 제출 산출물
+outputs/
+*.csv
+
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/

@@ -1,0 +1,45 @@
+name: a1
+seed: 0
+
+preprocess:
+  strategy: clahe_bilateral
+  resize: [100, 100]
+  clahe_clip_limit: 2.0
+
+color:
+  strategy: hsv_histogram
+  hue_bins: 90
+  saturation_bins: 128
+  spatial_grid: 8
+
+texture:
+  method: default
+  radius: 1
+  neighbors: 8
+
+gradient:
+  orientations: 6
+  pixels_per_cell: [16, 16]
+  cells_per_block: [2, 2]
+
+keypoint:
+  strategy: sift
+  max_features: 1500
+  contrast_threshold: 0.03
+  edge_threshold: 8
+  scales: [1.0, 1.2, 0.8]
+
+codebook:
+  strategy: bag_of_words
+  clusters: 64
+  max_descriptors: 30000
+  max_iterations: 100
+
+reducer:
+  dimensions: 128
+  whiten: true
+
+neighbors:
+  k: 7
+  metric: cosine
+  weights: distance

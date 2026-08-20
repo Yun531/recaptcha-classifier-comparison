@@ -1,0 +1,47 @@
+name: a3
+seed: 0
+
+preprocess:
+  strategy: clahe_nlmeans_grayworld
+  resize: [120, 120]
+  clahe_clip_limit: 3.0
+
+color:
+  strategy: hsv_joint_histogram
+  hue_bins: 90
+  saturation_bins: 128
+  spatial_grid: 12
+  joint_hue_bins: 60
+  joint_saturation_bins: 64
+
+texture:
+  method: uniform
+  radius: 2
+  neighbors: 16
+
+gradient:
+  orientations: 6
+  pixels_per_cell: [16, 16]
+  cells_per_block: [2, 2]
+
+keypoint:
+  strategy: root_sift
+  max_features: 2000
+  contrast_threshold: 0.03
+  edge_threshold: 6
+  scales: [1.0, 1.2, 0.8]
+
+codebook:
+  strategy: vlad
+  clusters: 128
+  max_descriptors: 30000
+  max_iterations: 100
+
+reducer:
+  dimensions: 128
+  whiten: true
+
+neighbors:
+  k: 7
+  metric: cosine
+  weights: distance
