@@ -1,7 +1,6 @@
 """디스크 입출력: 이미지 로딩, 스테이징, 아티팩트, 제출 CSV.
 
-아티팩트는 FittedModel 의 필드와 1:1 로 대응한다. cv2 검출기는 설정에서 다시
-만들 수 있으므로 저장하지 않는다.
+아티팩트는 FittedModel 의 필드와 1:1 로 대응한다.
 """
 
 from __future__ import annotations
